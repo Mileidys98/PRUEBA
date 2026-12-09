@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Proyecto en Informática</title>
+    <style>
+        body {
+            background-color: #cc0000; /* Fondo rojo */
+            color: #ffffff;            /* Letra blanca */
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        hr {
+            border: 1px solid #ffffff;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>MI PRIMER PROYECTO EN INFORMÁTICA</h1>
+
+    <h2>Información Personal</h2>
+    <ul>
+        <li><strong>Nombre:</strong> Mileidys Puente</li>
+        <li><strong>Correo electrónico:</strong> <a href="mailto:mileidys.puentebello@alum.uca.es">mileidys.puentebello@alum.uca.es</a></li>
+        <li><strong>País:</strong> Colombia</li>
+        <li><strong>Fecha:</strong> 9 de diciembre de 2026</li>
+    </ul>
+
+    <hr>
+
+    <h2>Resumen del Proyecto</h2>
+    <p>
+        Este proyecto de prueba forma parte del aprendizaje de herramientas informáticas en el 
+        <strong>Máster en Dirección Turística</strong> de la <strong>Universidad de Cádiz (UCA)</strong>.
+    </p>
+
+</body>
+</html>
