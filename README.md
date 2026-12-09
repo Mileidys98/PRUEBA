@@ -7,7 +7,7 @@ MI PRIMER REPOSITORIO DE GITHUB
 * **Correo electrónico:** [mileidys.puentebello@alum.uca.es](mailto:mileidys.puentebello@alum.uca.es)
 * **País:** Colombia
 * **Fecha:** 9 de diciembre de 2026
-* **Campus: Universidad de Cadiz: Jerez de la Frontera
+* **Campus:** Universidad de Cadiz: Jerez de la Frontera
 ---
 
 ## 📌 Resumen del Proyecto
